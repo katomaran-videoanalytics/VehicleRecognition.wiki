@@ -1,6 +1,6 @@
 Welcome to the VehicleRecognition wiki!
 
-# MY FLOW:
+# MY APPROACH:
 ### ENTRY CAM:
 
   1)The input for car detection will be taken from PrivateHire focused cam.
