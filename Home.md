@@ -37,12 +37,7 @@ FOR TEXT EXTRATION :  I referred this [VISION API](https://cloud.google.com/visi
 
 ### Example Images
 
-The input for car detection will be taken from PrivateHire focused cam
-[image](https://drive.google.com/open?id=1dQVHga0zOSXYjelZ50lrtPYwBbeOxAyh),
-[image2](https://drive.google.com/open?id=1LYwOiSnS9seRk53vX_LiZum2aEPpIpgE)
+[image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/blockdiagram.png)
 
-Types of number plates
-[Rectangle Plate](https://drive.google.com/open?id=1UuE8lYWhINgKEqtCMMweX8esSMQNjMDD),
-[Square Plate](https://drive.google.com/open?id=1YPyjApIZpRrNvWkwiKLIYWk2u_1e3r88)
 
 
