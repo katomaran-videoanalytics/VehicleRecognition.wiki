@@ -1,0 +1,1 @@
+We collected incam images around 240.Then I created a text file for incam images(both rectangle and square). The links for rectangle plate text file is [here](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/Rectangle.txt) and square plate text file is [here](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/square.txt)
