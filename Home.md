@@ -33,11 +33,11 @@ FOR NUMBER PLATE AND PRIVATEHIRE DETECTION :  I referred this [Youtube Playlist]
 FOR TEXT EXTRATION :  I referred this [VISION API](https://cloud.google.com/vision/)
 
 ### FLOW CHART : 
-  [Flowchart](https://drive.google.com/open?id=1cxGXXjdGyshuQ9ZIJultUhBp9IX-Kv1E)
+![Flowchart](https://drive.google.com/open?id=1cxGXXjdGyshuQ9ZIJultUhBp9IX-Kv1E)
 
 ### Example Images
 
-[image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/blockdiagram.png)
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/blockdiagram.png)
 
 
 
