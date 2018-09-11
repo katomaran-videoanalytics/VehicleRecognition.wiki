@@ -29,8 +29,8 @@
 ### Dataset Size: 38.5 MB
 ### Number of Data: 245
 ### Classifications of data. (number of data in each classification) : 
-* Rectangle = -
-* Square = -
+* Rectangle = 134
+* Square = 111
 ### Example image
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image21.jpg)
 ### URL for data: https://drive.google.com/open?id=1WMcdkWWSZKufmpYmDAGm5TehWWZNvnli
@@ -44,8 +44,8 @@
 ### Dataset Size: 24.8 MB
 ### Number of Data: 159
 ### Classifications of data. (number of data in each classification) : 
-* Rectangle = -
-* Square = -
+* Rectangle = 98
+* Square = 61
 
 ### URL for data: https://drive.google.com/open?id=1uM0TmsjxUKRyrDBn1MuOv7hIdvuexKGk
 ### Example image
