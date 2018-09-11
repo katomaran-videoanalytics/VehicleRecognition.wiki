@@ -1,0 +1,34 @@
+### MODEL ONE
+Total number of images=324
+* Rectangle=159
+* Square=165
+Image size:
+* width = 1116 pixels
+* Height = 898 pixels
+Model_Used=ssd_mobilenet
+
+Training steps=52000
+
+Model is trained by tensorflow
+
+Works well for Incam but it fails for outcam, because for training the outcam images is not given. So this model can applicable for only incam and not suitable for outcam.
+
+The model has been tested for [34](https://drive.google.com/open?id=1HZR6MySVJ7GMAiUImk4UPKmIfxH0QAXs) images and passed [32](https://drive.google.com/open?id=1bFfZFDSPI9LERSFgIvFyB1wDle2_kWNY) images it almost gives 90% accuracy. The test results can be found [here](https://drive.google.com/open?id=15XjrtYbAD-aiMCwSJ6gGXtEZxzHAWxVH) 
+
+### MODEL TWO
+This model is going to create for outcam with the specification mentioned below
+
+Number of images=324(Good clarity with good Annotation)
+
+Image size:
+* width = 1116 pixels
+* Height = 898 pixels
+
+
+Model_Used=ssd_mobilenet
+
+Training steps=52000
+
+Model is trained by tensorflow
+
+This model must gives the same result which given by incam model to the images taken from outcam. 
