@@ -5,8 +5,8 @@
 ### Dataset Size: 
 ### Number of Data:
 ### Classifications of data. (number of data in each classification) 
-### URL for data:
 ### Example image
+### URL for data:
 
 # S.NO:2 
 ## Author name:
@@ -33,7 +33,7 @@
 * Square = 111
 ### Example image
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image21.jpg)
-### URL for data: https://drive.google.com/open?id=1WMcdkWWSZKufmpYmDAGm5TehWWZNvnli
+### URL for data: (https://drive.google.com/open?id=1WMcdkWWSZKufmpYmDAGm5TehWWZNvnli)
 
 
 
@@ -47,7 +47,6 @@
 * Rectangle = 98
 * Square = 61
 
-### URL for data: https://drive.google.com/open?id=1uM0TmsjxUKRyrDBn1MuOv7hIdvuexKGk
 ### Example image
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image52.jpg)
-
+### URL for data: (https://drive.google.com/open?id=1uM0TmsjxUKRyrDBn1MuOv7hIdvuexKGk)
