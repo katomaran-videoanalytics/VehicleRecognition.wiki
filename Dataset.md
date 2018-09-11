@@ -49,5 +49,5 @@
 
 ### URL for data: https://drive.google.com/open?id=1uM0TmsjxUKRyrDBn1MuOv7hIdvuexKGk
 ### Example image
-![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image1.jpg)
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image52.jpg)
 
