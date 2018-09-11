@@ -19,7 +19,8 @@
 * Square = 87
 ### Example image
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image1.jpg)
-### URL for data: https://drive.google.com/open?id=1QXIy7PcxCyCxBWxXmGSUvxEJF-P89lSy
+### URL for data:
+ https://drive.google.com/open?id=1QXIy7PcxCyCxBWxXmGSUvxEJF-P89lSy
 
 
 # S.NO:3
@@ -33,7 +34,8 @@
 * Square = 111
 ### Example image
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image21.jpg)
-### URL for data: (https://drive.google.com/open?id=1WMcdkWWSZKufmpYmDAGm5TehWWZNvnli)
+### URL for data: 
+https://drive.google.com/open?id=1WMcdkWWSZKufmpYmDAGm5TehWWZNvnli
 
 
 
@@ -49,4 +51,5 @@
 
 ### Example image
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image52.jpg)
-### URL for data: (https://drive.google.com/open?id=1uM0TmsjxUKRyrDBn1MuOv7hIdvuexKGk)
+### URL for data: 
+https://drive.google.com/open?id=1uM0TmsjxUKRyrDBn1MuOv7hIdvuexKGk
