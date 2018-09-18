@@ -10,7 +10,9 @@
 https://drive.google.com/open?id=1qk7VoRisDz9rqddZd8UaCM3yMOII6iSx
 
 ### Handled Problems:
-* Number_plate is recognized with less accuracy (******* Whats the number?  How many in_cam images were tested?? how many gave the correct output? How many out_cam images were tested?? how many gave the correct output? ******** ) because the model was created with Incam dataset.
+* Number_plate is recognized with less accuracy because the model was created with Incam dataset.
+
+* Because of wrong detection, OCR is not processed well.
 
   FAQ
 
@@ -34,7 +36,7 @@ https://drive.google.com/open?id=1qk7VoRisDz9rqddZd8UaCM3yMOII6iSx
 
           16
 
-* Because of wrong detection, OCR is not processed well.
+
 
 ### FUTURE WORKS:
 * So the model to be trained by the Outcam dataset.
