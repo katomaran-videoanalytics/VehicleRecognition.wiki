@@ -3,36 +3,41 @@
 ## Author name:
 ## Folder Name: Outcam_Detection_testing1
 ## Date of creation: 2/9/2018
-### Folder Size: 74.3 MB
+### Folder Size: 142.8 MB
 ### Dataset name: Lost_Numberplate_Dataset
 ### URL for data: 
 
-https://drive.google.com/open?id=1qk7VoRisDz9rqddZd8UaCM3yMOII6iSx
+https://drive.google.com/open?id=1Nr7okr1GEk3AyZOC6SLI6Tax99Hcpl2R
 
 ### Handled Problems:
 * Number_plate is recognized with less accuracy because the model was created with Incam dataset.
 
 * Because of wrong detection, OCR is not processed well.
 
+* OCR Result
+
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/Screenshot%20from%202018-09-18%2020-54-09.png) 
+ 
+
   FAQ
 
-      * Whats the number? 
+      * Total number of tested images for number_plate detection?
 
           68
 
-      * How many in_cam images were tested?
+      * How many in_cam images were tested for number_plate detection?
 
           34
 
-      * how many gave the correct output?
+      * how many gave the correct output for number_plate detection?
 
           32
 
-      * How many out_cam images were tested?
+      * How many out_cam images were tested for number_plate detection?
 
           34
 
-      * how many gave the correct output?
+      * how many gave the correct output for number_plate detection?
 
           16
 
@@ -46,16 +51,21 @@ https://drive.google.com/open?id=1qk7VoRisDz9rqddZd8UaCM3yMOII6iSx
 # UPDATED MODEL
 # S.NO:2
 ## Author name:
-## Folder Name: Outcam_Detection_testing2
+## Folder Name: Outcam_detection_testing2
 ## Date of creation: 12/9/2018
-### Folder Size: 74.4 MB
+### Folder Size: 97.5 MB
 ### Dataset_name: Outcam_Dataset
 ### URL for data: 
 
-https://drive.google.com/open?id=1OQCjMF1uMcycsyzqazoT772V3ZkpkOGA
+https://drive.google.com/open?id=1CvbQWPx2x20ag2LBMEtZ0wmJtLMBeUhJ
 
 ### Testing:
+* On testing the number plate detection is perfect.
 
-*** Is the problem solved all the vehicles are getting detected in the OUTCAM and INCAM images??
- 
-      Yes
+* OCR Result
+
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/Screenshot%20from%202018-09-18%2020-37-13.png)
+
+### Comparison
+
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/Screenshot%20from%202018-09-18%2021-21-12.png)
