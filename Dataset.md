@@ -18,7 +18,7 @@
 * Rectangle = 145
 * Square = 87
 ### Example image
-![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/image1.jpg)
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/incam.jpg)
 ### URL for data:
  https://drive.google.com/open?id=1QXIy7PcxCyCxBWxXmGSUvxEJF-P89lSy
 
