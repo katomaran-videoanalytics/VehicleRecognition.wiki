@@ -16,7 +16,7 @@ https://drive.google.com/open?id=1Nr7okr1GEk3AyZOC6SLI6Tax99Hcpl2R
 
 * OCR Result
 
-![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/Screenshot%20from%202018-09-18%2020-54-09.png) 
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/testing1.png) 
  
 
   FAQ
@@ -64,8 +64,8 @@ https://drive.google.com/open?id=1CvbQWPx2x20ag2LBMEtZ0wmJtLMBeUhJ
 
 * OCR Result
 
-![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/Screenshot%20from%202018-09-18%2020-37-13.png)
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/testing2.png)
 
 ### Comparison
 
-![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/Screenshot%20from%202018-09-18%2021-21-12.png)
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/overallcomp.png)
