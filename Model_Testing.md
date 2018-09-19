@@ -69,3 +69,6 @@ https://drive.google.com/open?id=1CvbQWPx2x20ag2LBMEtZ0wmJtLMBeUhJ
 ### Comparison
 
 ![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/overallcomp.png)
+
+### Working
+![image](https://github.com/katomaran-videoanalytics/VehicleRecognition/blob/master/test2.png)
